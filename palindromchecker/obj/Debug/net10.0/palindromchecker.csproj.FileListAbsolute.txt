@@ -1,0 +1,14 @@
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\bin\Debug\net10.0\palindromchecker.exe
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\bin\Debug\net10.0\palindromchecker.deps.json
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\bin\Debug\net10.0\palindromchecker.runtimeconfig.json
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\bin\Debug\net10.0\palindromchecker.dll
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\bin\Debug\net10.0\palindromchecker.pdb
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\palindromchecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\palindromchecker.AssemblyInfoInputs.cache
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\palindromchecker.AssemblyInfo.cs
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\palindromchecker.csproj.CoreCompileInputs.cache
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\palindromchecker.dll
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\refint\palindromchecker.dll
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\palindromchecker.pdb
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\palindromchecker.genruntimeconfig.cache
+C:\Users\ThinkPad\Documents\palindrom\palindromchecker\obj\Debug\net10.0\ref\palindromchecker.dll
